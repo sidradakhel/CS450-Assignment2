@@ -1,0 +1,97 @@
+/* Section + container */
+.portfolio-section {
+    padding: 30px 20px 70px;
+    background: #f7f7f7;
+  }
+  .portfolio-container {
+    max-width: 1200px;
+    margin: 0 auto;
+  }
+  
+  /* === Title: match Resume underline === */
+  .portfolio-title {
+    text-align: center;
+    font-size: 2.5rem;
+    color: #333;
+    margin-bottom: 2.2rem;
+    position: relative;
+    border: none;
+  }
+  .portfolio-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 60px;
+    height: 3px;
+    background-color: #272727; /* same as resume */
+  }
+  
+  /* Grid */
+  .project-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.25rem;
+    justify-content: center;
+  }
+  
+  /* Card */
+  .project-card {
+    display: flex;
+    flex-direction: column;
+    width: 340px;
+    background: #fff;
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 24px rgba(0,0,0,0.08);
+  }
+  
+  /* Media */
+  .project-media img {
+    width: 100%;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+  }
+  
+  /* Body */
+  .project-body {
+    padding: 1rem 1rem 0.75rem;
+  }
+  .project-name { margin: 0 0 0.25rem; color: #222; }
+  .project-desc { margin: 0; color: #555; line-height: 1.5; }
+  
+  /* Tech chips */
+  .tech-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-top: 0.75rem;
+  }
+  .tech-chip {
+    background: #ececec;
+    border-radius: 999px;
+    padding: 0.35rem 0.7rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #333;
+  }
+  
+  /* Actions */
+  .project-actions {
+    display: flex;
+    gap: 0.5rem;
+    padding: 0.75rem 1rem 1rem;
+  }
+  .btn.small {
+    font-size: 0.9rem;
+    padding: 0.55rem 0.9rem;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+  }
+  .btn.small.primary { background: #333; color: #fff; }
+  .btn.small.ghost { background: #f2f2f2; color: #222; }
+  .btn.small:hover { transform: translateY(-1px); transition: transform 0.15s ease; }
+  
