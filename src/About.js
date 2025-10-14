@@ -8,15 +8,13 @@ class About extends Component {
         <h2 className="section-title">About Me</h2>
 
         <div className="about-wrap">
-          {/* Professional Image (placeholder) */}
+          {/* Image */}
           <img
             className="photo-card"
             src={`${process.env.PUBLIC_URL}/sidra.jpg`}              
             alt="Sidra Dakhel professional headshot"
           />
-          {/* If you have a real image, replace the div above with:
-              <img className="photo-card" src="/me.jpg" alt="Your professional headshot" />
-          */}
+          {}
 
           {/* Text + visual elements */}
           <div className="about-right">

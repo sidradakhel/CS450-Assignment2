@@ -1,4 +1,4 @@
-/* Contact Section Styles */
+
 .contact-section {
   padding: 10px 0;
   color: black;
@@ -26,7 +26,7 @@
   align-items: flex-start;
 }
 
-/* Contact Information Styles */
+
 .contact-info {
   border-radius: 10px;
   flex: 1;
@@ -90,7 +90,7 @@
   font-weight: 500;
 }
 
-/* Social Media Styles */
+
 .social-media {
   display: flex;
   flex-direction: column;
