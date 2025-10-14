@@ -8,7 +8,7 @@ class About extends Component {
         <h2 className="section-title">About Me</h2>
 
         <div className="about-wrap">
-          {/* Image */}
+          {}
           <img
             className="photo-card"
             src={`${process.env.PUBLIC_URL}/sidra.jpg`}              
@@ -36,14 +36,7 @@ class About extends Component {
               <span className="chip">Git</span>
             </div>
 
-            <div className="about-cta">
-              <a className="btn primary" href="#" onClick={(e) => e.preventDefault()}>
-                Download Resume
-              </a>
-              <a className="btn ghost" href="#" onClick={(e) => e.preventDefault()}>
-                View Projects
-              </a>
-            </div>
+            
           </div>
         </div>
       </section>

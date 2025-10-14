@@ -11,13 +11,13 @@ function Contact() {
     },
     {
       title: 'Phone',
-      detail: '+1 (973) 818-1330',
+      detail: '+1 (973) 818-1337',
       link: 'tel:+15551234567',
       icon: '📱'
     },
     {
       title: 'Location',
-      detail: 'Newark NJ',
+      detail: 'Newark, NJ',
       link: null,
       icon: '📍'
     },
@@ -42,18 +42,13 @@ function Contact() {
           <div className="social-media">
             <h4 className="social-title">Follow Me</h4>
             <div className="social-links">
-              <a href="#" className="social-link github">
+              <a href="https://github.com/sidradakhel" className="social-link github">
                 <span className="social-icon">🐙</span> GitHub
               </a>
-              <a href="#" className="social-link linkedin">
+              <a href="https://www.linkedin.com/in/sidra-dakhel/" className="social-link linkedin">
                 <span className="social-icon">💼</span> LinkedIn
               </a>
-              <a href="#" className="social-link twitter">
-                <span className="social-icon">🐦</span> Twitter
-              </a>
-              <a href="#" className="social-link instagram">
-                <span className="social-icon">📸</span> Instagram
-              </a>
+              
             </div>
           </div>
         </div>
